@@ -35,9 +35,9 @@ Covers system boundaries, security considerations, infrastructure decisions, and
 
 A company-owned, public Go reference implementation with an HTTP edge service, an Orders service, PostgreSQL persistence, OpenTelemetry, Docker Compose, and automated tests. It is an **early working vertical slice**, not a production-ready Kubernetes deployment.
 
-### [microendpoint-stack](https://github.com/manny-ovena/microendpoint-stack)
+### [Cluster Security Operator](https://github.com/manny-ovena/cluster-security-operator)
 
-A public Go project exploring cloud-portable, specification-driven microservice architecture.
+Kubernetes security policies, reconciliation, drift correction, and NetworkPolicy.A public Go project exploring cloud-portable, specification-driven microservice architecture.
 
 ### Rust projects
 
