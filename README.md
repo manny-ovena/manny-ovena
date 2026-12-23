@@ -23,9 +23,13 @@ My strongest foundation is in **C#/.NET and Azure**, complemented by experience 
 
 ## Selected engineering work
 
-### [Invariant Solutions](https://invariantsolutions.ai)
+### [Invariant Solutions Architecture](https://github.com/manny-ovena/invariant-solutions-architecture)
 
-The live website for my software engineering consultancy, built with React, TypeScript, Python, and AWS infrastructure as code. **The application source is private.**
+A public architecture case study documenting the design of the Invariant Solutions website, including React, TypeScript, Python/FastAPI, AWS Lambda, and Terraform.
+
+Covers system boundaries, security considerations, infrastructure decisions, and engineering tradeoffs. The application source remains private.
+
+**Live website:** [Invariant Solutions](https://invariantsolutions.ai)
 
 ### [Microservices Reference Platform](https://github.com/invariant-solutions-ai/microservice-reference-platform)
 
